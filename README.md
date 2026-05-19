@@ -1,4 +1,6 @@
 # Parma
+
+[简体中文](README_zh-CN.md)
 Display Markdown using pure SwiftUI components. Taking advantages of `ViewBuilder` to make custom appearances for `Text` and `View`.
 
 ## Example
